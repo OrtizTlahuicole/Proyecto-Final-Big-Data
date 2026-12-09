@@ -1,0 +1,113 @@
+vehiculos_categoria	C1	209471881	255192
+vehiculos_categoria	C2	83836766	255192
+vehiculos_categoria	C3	20955976	255192
+vehiculos_categoria	C4	6028894	255192
+vehiculos_categoria	C5	3380489	255192
+vehiculos_categoria	C6	6686905	255192
+vehiculos_hora	0	5605715	63798
+vehiculos_hora	1	3801807	63798
+vehiculos_hora	10	17921542	63798
+vehiculos_hora	11	17990497	63798
+vehiculos_hora	12	18304632	63798
+vehiculos_hora	13	18956456	63798
+vehiculos_hora	14	19460184	63798
+vehiculos_hora	15	19429352	63798
+vehiculos_hora	16	19031410	63798
+vehiculos_hora	17	19269495	63798
+vehiculos_hora	18	19440239	63798
+vehiculos_hora	19	18423412	63798
+vehiculos_hora	2	2857675	63798
+vehiculos_hora	20	17042047	63798
+vehiculos_hora	21	15258091	63798
+vehiculos_hora	22	12498848	63798
+vehiculos_hora	23	8610127	63798
+vehiculos_hora	3	2566661	63798
+vehiculos_hora	4	3476360	63798
+vehiculos_hora	5	6678905	63798
+vehiculos_hora	6	12050287	63798
+vehiculos_hora	7	16175810	63798
+vehiculos_hora	8	17662136	63798
+vehiculos_hora	9	17849223	63798
+vehiculos_vialidad	AV. 503	696502	4464
+vehiculos_vialidad	CALZADA IGNACIO ZARAGOZA	39628244	102672
+vehiculos_vialidad	CAMARONES	2558122	13392
+vehiculos_vialidad	CHAPULTEPEC	6484832	44640
+vehiculos_vialidad	EDUARDO MOLINA	5277960	44640
+vehiculos_vialidad	EJE 1 ORIENTE	9072686	75888
+vehiculos_vialidad	EJE 1 PONIENTE	20577425	93744
+vehiculos_vialidad	EJE 2 NORTE	7894837	40176
+vehiculos_vialidad	EJE 2 ORIENTE	11560302	84816
+vehiculos_vialidad	EJE 2 SUR	3908880	40176
+vehiculos_vialidad	EJE 2A SUR	1488721	17856
+vehiculos_vialidad	EJE 3 NORTE	13829862	93744
+vehiculos_vialidad	EJE 3 PONIENTE	4152315	26784
+vehiculos_vialidad	EJE 4 NORTE	6823184	58032
+vehiculos_vialidad	EJE 4 SUR	9095365	66960
+vehiculos_vialidad	EJE CENTRAL LÁZARO CÁRDENAS	24573643	111600
+vehiculos_vialidad	EJE TRONCAL METROPOLITANO-EJE 3 ORIENTE	38140513	116064
+vehiculos_vialidad	INSURGENTES	34702359	160704
+vehiculos_vialidad	MARINA NACIONAL	9373244	44640
+vehiculos_vialidad	MÉXICO - TACUBA	4021175	40176
+vehiculos_vialidad	PERIFÉRICO	15576614	35712
+vehiculos_vialidad	RUBÉN DARÍO	687021	8928
+vehiculos_vialidad	RÍO SAN JOAQUÍN	11847154	40176
+vehiculos_vialidad	TLALPAN	38330514	102672
+vehiculos_vialidad	UNIVERSIDAD	4866230	40176
+vehiculos_vialidad	VIADUCTO TLALPAN	5193207	22320
+velocidad_dia	0	51.4914	29025
+velocidad_dia	1	51.2589	29681
+velocidad_dia	2	50.9624	29789
+velocidad_dia	3	51.1901	29332
+velocidad_dia	4	51.4764	36255
+velocidad_dia	5	52.5287	37331
+velocidad_dia	6	53.8711	37237
+velocidad_hora	0	54.1093	9440
+velocidad_hora	1	54.4854	9329
+velocidad_hora	10	52.0604	9813
+velocidad_hora	11	51.8764	9831
+velocidad_hora	12	51.5148	9798
+velocidad_hora	13	50.9590	9711
+velocidad_hora	14	50.0055	9680
+velocidad_hora	15	49.8000	9668
+velocidad_hora	16	50.0692	9687
+velocidad_hora	17	49.9015	9733
+velocidad_hora	18	49.2690	9719
+velocidad_hora	19	48.4258	9642
+velocidad_hora	2	54.6539	9159
+velocidad_hora	20	49.0611	9699
+velocidad_hora	21	50.3303	9668
+velocidad_hora	22	52.0563	9666
+velocidad_hora	23	53.2266	9496
+velocidad_hora	3	55.0404	9142
+velocidad_hora	4	55.4634	9064
+velocidad_hora	5	54.9434	9023
+velocidad_hora	6	53.2952	8975
+velocidad_hora	7	52.3807	9310
+velocidad_hora	8	51.8855	9595
+velocidad_hora	9	52.0439	9802
+velocidad_vialidad	AV. 503	28.0728	727
+velocidad_vialidad	CALZADA IGNACIO ZARAGOZA	59.7934	15269
+velocidad_vialidad	CAMARONES	56.8236	1389
+velocidad_vialidad	CHAPULTEPEC	47.1552	6806
+velocidad_vialidad	EDUARDO MOLINA	48.7501	6833
+velocidad_vialidad	EJE 1 ORIENTE	50.6895	10702
+velocidad_vialidad	EJE 1 PONIENTE	52.5617	14310
+velocidad_vialidad	EJE 2 NORTE	56.8142	6611
+velocidad_vialidad	EJE 2 ORIENTE	48.3135	13372
+velocidad_vialidad	EJE 2 SUR	43.4502	6427
+velocidad_vialidad	EJE 2A SUR	32.4193	2960
+velocidad_vialidad	EJE 3 NORTE	44.4630	13206
+velocidad_vialidad	EJE 3 PONIENTE	38.3577	3615
+velocidad_vialidad	EJE 4 NORTE	56.1479	9433
+velocidad_vialidad	EJE 4 SUR	54.6399	8832
+velocidad_vialidad	EJE CENTRAL LÁZARO CÁRDENAS	52.1825	16935
+velocidad_vialidad	EJE TRONCAL METROPOLITANO-EJE 3 ORIENTE	53.2699	18446
+velocidad_vialidad	INSURGENTES	53.7007	22875
+velocidad_vialidad	MARINA NACIONAL	52.3521	6802
+velocidad_vialidad	MÉXICO - TACUBA	46.3307	6536
+velocidad_vialidad	PERIFÉRICO	57.6951	5319
+velocidad_vialidad	RUBÉN DARÍO	51.4372	1130
+velocidad_vialidad	RÍO SAN JOAQUÍN	61.4254	6300
+velocidad_vialidad	TLALPAN	51.6949	14663
+velocidad_vialidad	UNIVERSIDAD	56.7735	6323
+velocidad_vialidad	VIADUCTO TLALPAN	53.1112	2829

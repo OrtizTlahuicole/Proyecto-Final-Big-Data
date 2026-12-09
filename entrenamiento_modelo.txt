@@ -1,0 +1,11 @@
+ENTRENAMIENTO DEL MODELO
+Registros de entrenamiento: 176358
+Registros de prueba: 52292
+ENTRENAMIENTO COMPLETADO
+
+METRICAS DE EVALUACION
+                modelo       MAE      RMSE        R2
+Media de entrenamiento 12.757854 17.179732 -0.000360
+         Random Forest 10.421255 13.936613  0.341679
+
+ARCHIVOS GENERADOS CORRECTAMENTE
