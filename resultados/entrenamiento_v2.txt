@@ -1,0 +1,68 @@
+
+DIVISION TEMPORAL
+Ajuste: 132311
+Validacion: 44047
+Entrenamiento final: 176358
+Prueba final: 52292
+
+ENTRENANDO: CatBoost profundidad 6
+0:	learn: 11.8009259	test: 12.0765305	best: 12.0765305 (0)	total: 84.7ms	remaining: 1m 24s
+100:	learn: 6.8474043	test: 7.0504538	best: 7.0504538 (100)	total: 2.74s	remaining: 24.4s
+200:	learn: 6.4015857	test: 6.5781260	best: 6.5781260 (200)	total: 5.72s	remaining: 22.7s
+300:	learn: 6.1804704	test: 6.3751338	best: 6.3751338 (300)	total: 8.82s	remaining: 20.5s
+400:	learn: 6.0612523	test: 6.2674629	best: 6.2674629 (400)	total: 12.1s	remaining: 18.1s
+500:	learn: 5.9491277	test: 6.1878523	best: 6.1878523 (500)	total: 15.4s	remaining: 15.3s
+600:	learn: 5.8665781	test: 6.1331029	best: 6.1327903 (599)	total: 18.8s	remaining: 12.5s
+700:	learn: 5.8005769	test: 6.0978809	best: 6.0978809 (700)	total: 21.9s	remaining: 9.36s
+800:	learn: 5.7410971	test: 6.0582816	best: 6.0571076 (798)	total: 25.2s	remaining: 6.26s
+900:	learn: 5.6822018	test: 6.0165903	best: 6.0165903 (900)	total: 28.7s	remaining: 3.15s
+999:	learn: 5.6304142	test: 5.9881896	best: 5.9862371 (991)	total: 31.9s	remaining: 0us
+
+bestTest = 5.986237072
+bestIteration = 991
+
+Shrink model to first 992 iterations.
+
+ENTRENANDO: CatBoost profundidad 8
+0:	learn: 12.0646946	test: 12.3052384	best: 12.3052384 (0)	total: 46.7ms	remaining: 46.6s
+100:	learn: 6.6692987	test: 6.9663591	best: 6.9663591 (100)	total: 4.79s	remaining: 42.6s
+200:	learn: 6.1754669	test: 6.4908171	best: 6.4908171 (200)	total: 10.5s	remaining: 41.6s
+300:	learn: 5.8760422	test: 6.2205759	best: 6.2205759 (300)	total: 16.4s	remaining: 38s
+400:	learn: 5.6304146	test: 6.0102612	best: 6.0102612 (400)	total: 22.3s	remaining: 33.3s
+500:	learn: 5.4810511	test: 5.9040911	best: 5.9040911 (500)	total: 28.6s	remaining: 28.5s
+600:	learn: 5.3687533	test: 5.8206911	best: 5.8205494 (597)	total: 34.7s	remaining: 23s
+700:	learn: 5.2861376	test: 5.7723700	best: 5.7723700 (700)	total: 41.2s	remaining: 17.6s
+800:	learn: 5.2009823	test: 5.7211197	best: 5.7211197 (800)	total: 47.6s	remaining: 11.8s
+900:	learn: 5.1398814	test: 5.6841696	best: 5.6841696 (900)	total: 53.7s	remaining: 5.9s
+999:	learn: 5.0939976	test: 5.6665876	best: 5.6652443 (997)	total: 59.7s	remaining: 0us
+
+bestTest = 5.665244295
+bestIteration = 997
+
+Shrink model to first 998 iterations.
+
+COMPARACION EN VALIDACION
+                              modelo      MAE     RMSE       R2
+                    Perfil historico 4.509943 8.143600 0.770810
+ CatBoost profundidad 8 + perfil 0.5 4.891112 8.465097 0.752356
+ CatBoost profundidad 6 + perfil 0.5 4.992747 8.310302 0.761330
+CatBoost profundidad 8 + perfil 0.25 5.243236 8.921883 0.724909
+CatBoost profundidad 6 + perfil 0.25 5.450276 8.684382 0.739360
+              CatBoost profundidad 8 5.665245 9.542379 0.685314
+              CatBoost profundidad 6 5.986238 9.224955 0.705902
+
+MODELO SELECCIONADO: Perfil historico
+
+========== METRICAS FINALES ==========
+                modelo       MAE      RMSE        R2
+Media de entrenamiento 12.757854 17.179732 -0.000360
+         Random Forest 10.421255 13.936613  0.341679
+      Perfil historico  4.664087  8.534087  0.753147
+
+========== CAMBIOS RESPECTO A V1 ==========
+Reduccion MAE: 55.24 %
+Reduccion RMSE: 38.76 %
+Cambio R2: 0.4115
+
+Escenarios generados: 56784
+PROCESO COMPLETADO
